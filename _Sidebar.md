@@ -1,2 +1,2 @@
 [![us](https://github.com/user-attachments/assets/04833076-c4b3-4652-99d2-819a672ff032)](https://github.com/regpab/hackerpg-doc/wiki)
-[![ru](https://github.com/user-attachments/assets/f9f2f0c1-cd4b-4855-959a-66a6b59ea5ad)](https://github.com/regpab/hackerpg-doc/wiki/Home%E2%80%90ru%E2%80%90RU)
+[![ru](https://github.com/user-attachments/assets/f9f2f0c1-cd4b-4855-959a-66a6b59ea5ad)](https://github.com/regpab/hackerpg-doc/wiki/Home-ru-RU)
