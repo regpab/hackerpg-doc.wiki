@@ -23,3 +23,13 @@
 * **`attack(angle)`**
 
 Атакует основным оружием персонажа в направлении **angle**, где, при значении **angle** равному 0, персонаж будет двигаться вверх, а при значении равному 180 - вниз (см. [Направления](https://github.com/regpab/hackerpg-doc/wiki/Directions-ru-RU)). Урон и характер атак зависит от текущего оружия (см. [Оружие](https://github.com/regpab/hackerpg-doc/wiki/Weapons-ru-RU)).
+
+Менять текущее оружие можно при помощи сундуков или в меню талантов (см. [Выпадающие предметы](https://github.com/regpab/hackerpg-doc/wiki/Drop-ru-RU) и [Таланты](https://github.com/regpab/hackerpg-doc/wiki/Talents-ru-RU)).
+
+### Skill
+* **`skill(angle)`**
+
+Использует способность персонажа в направлении **angle**, где, при значении **angle** равному 0, персонаж будет двигаться вверх, а при значении равному 180 - вниз (см. [Направления](https://github.com/regpab/hackerpg-doc/wiki/Directions-ru-RU)). Способность зависит от текущего выбранного навыка (см. [Навыки](https://github.com/regpab/hackerpg-doc/wiki/Skills-ru-RU)).
+
+Менять текущий навык можно при помощи сундуков или в меню талантов (см. [Выпадающие предметы](https://github.com/regpab/hackerpg-doc/wiki/Drop-ru-RU) и [Таланты](https://github.com/regpab/hackerpg-doc/wiki/Talents-ru-RU)).
+> Некоторые способнсоти не требуют направления, в таком случае можно опустить параметр **angle**, просто использовав **`skill()`**. Команда так же будет работать и с переданным значением **angle**, но проигнорирует его. Для тех способностей, что обязательно требуют направления, команда **`skill()`** будет считаться невалидной (см. [Навыки](https://github.com/regpab/hackerpg-doc/wiki/Skills-ru-RU)).
